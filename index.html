@@ -29,7 +29,7 @@ tr:hover{background:#f8fafc}
 tr.sel{background:#dbeafe !important}
 #mNF > div{background:#ffffff !important;color:#1e293b !important;border:2px solid #0284c7 !important}
 #mNF h3{color:#0f172a !important}
-</style><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0f172a"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></head><body>
+</style><link rel="manifest" href="manifest.json"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></head><body>
 <div id="loginScreen" class="ov"><div class="bx"><h2>AZEVEDO TEC</h2><p style="font-size:11px;color:#64748b">Engenharia, Solar, CFTV, Obras & Materiais</p>
 <input id="uIn" value="admin"><input id="pIn" type="password" value="1234" onkeydown="if(event.key==='Enter')entrar()">
 <button class="btn b2" style="width:100%" onclick="entrar()">ENTRAR</button></div></div>
@@ -878,7 +878,7 @@ impOS = function() {
     table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
     th, td { border: 1px solid #cbd5e1; padding: 7px; text-align: left; background: rgba(255,255,255,0.75); }
     th { background: rgba(241,245,249,0.9); }
-  </style></head><body>
+  </style><link rel="manifest" href="manifest.json"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></head><body>
   ${logo ? `<img src="${logo}" class="watermark">` : ''}
   <div class="conteudo">
     <div class="topo">
@@ -1076,7 +1076,7 @@ function imprimirOrcamento() {
     table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
     th, td { border: 1px solid #cbd5e1; padding: 7px; text-align: left; background: rgba(255,255,255,0.75); }
     th { background: rgba(241,245,249,0.9); }
-  </style></head><body>
+  </style><link rel="manifest" href="manifest.json"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></head><body>
   ${logo ? `<img src="${logo}" class="watermark">` : ''}
   <div class="conteudo">
     <div class="topo">
@@ -1259,7 +1259,7 @@ function imprimirTabelaPrecos() {
     table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 12px; }
     th, td { border: 1px solid #cbd5e1; padding: 7px; text-align: left; background: rgba(255,255,255,0.82); }
     th { background: rgba(241,245,249,0.95); }
-  </style></head><body>
+  </style><link rel="manifest" href="manifest.json"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></head><body>
   ${logo ? `<img src="${logo}" class="wm">` : ''}
   <div class="cnt">
     <div class="top">${logo ? `<img src="${logo}">` : ''}<div><h2 style="margin:0">${cfg.fantasia || 'AZEVEDO TEC'}</h2><small>${cfg.razao || ''} | CNPJ: ${cfg.cnpj || ''} | Tel: ${cfg.tel || ''}</small></div></div>
@@ -1609,7 +1609,7 @@ function imprimirFechamentoCaixa() {
   const cfg = db.config || {};
   const logo = cfg.logo || '';
   const w = window.open('');
-  w.document.write(`<html><head><title>Fechamento Caixa ${dt}</title><style>body{font-family:Arial;padding:24px;color:#1e293b}table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}th,td{border:1px solid #cbd5e1;padding:7px;text-align:left}th{background:#f1f5f9}</style></head><body>
+  w.document.write(`<html><head><title>Fechamento Caixa ${dt}</title><style>body{font-family:Arial;padding:24px;color:#1e293b}table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px}th,td{border:1px solid #cbd5e1;padding:7px;text-align:left}th{background:#f1f5f9}</style><link rel="manifest" href="manifest.json"><script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js");}</script></head><body>
     <div style="display:flex;align-items:center;gap:14px;border-bottom:2px solid #0284c7;padding-bottom:10px">
       ${logo ? `<img src="${logo}" style="max-height:55px">` : ''}
       <div><h2 style="margin:0">${cfg.fantasia || 'AZEVEDO TEC'}</h2><small>CNPJ: ${cfg.cnpj || ''} | ${cfg.end || ''}</small></div>
